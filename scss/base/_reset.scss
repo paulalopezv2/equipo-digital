@@ -1,8 +1,7 @@
 @use "../abstracts/variables" as v;
 
-
 body {
-   margin: 0;
-   font-family: v.$font-main;
-   background: v.$bg-page;
+  margin: 0;
+  font-family: v.$font-main;
+  background: v.$bg-page;
 }

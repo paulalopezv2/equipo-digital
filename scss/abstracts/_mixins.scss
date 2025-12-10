@@ -1,18 +1,20 @@
 @mixin card-base {
-   border-radius: 10px;
-   background: white;
-   padding: 20px;
-   box-shadow: 0px 0px 10px rgba(0,0,0,.1);
+  border-radius: 10px;
+  background: white;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
 }
 
+/* mixin de tema: recibe un color */
 @mixin apply-theme($color) {
-   border-top: 5px solid $color;
+  border-top: 5px solid $color;
 
-   .profile__role {
-      color: $color;
-   }
-   .profile__btn {
-      background: $color;
-      color: white;
-   }
+  .profile__role {
+    color: $color;
+  }
+
+  .profile__btn {
+    background: $color;
+    color: white;
+  }
 }
