@@ -1,0 +1,40 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.profile {
+   @include m.card-base;
+   margin-bottom: 20px;
+   width: 300px;   // tamaño fijo
+
+   border: 1px solid #ddd;
+
+   &__header{}
+   &__role{}
+   &__name{}
+   &__body{}
+   &__btn{
+      border: none;
+      padding: 8px;
+   }
+}
+
+/* MODIFICADORES (BEM) */
+.profile--design {
+   @include m.apply-theme(v.$color-design);
+}
+
+.profile--code {
+   @include m.apply-theme(v.$color-code);
+}
+
+.profile--marketing {
+   @include m.apply-theme(v.$color-market);
+}
+
+
+/* GRID PARA LAS 3 TARJETAS */
+.grid-container{
+  display:flex;
+  gap: 30px;
+  justify-content: center;
+}
